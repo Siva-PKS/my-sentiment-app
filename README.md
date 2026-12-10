@@ -21,7 +21,7 @@ Last updated: **2026-12-10 14:25:11.106 UTC**
 
 ## Top Referrers (last 14 days)
 <!-- REFERRERS:START -->
-Last updated: **2026-12-09 11:42:48.067 UTC**
+Last updated: **2026-12-10 14:36:28.139 UTC**
 
 - (no data in the last 14 days)
 <!-- REFERRERS:END -->
